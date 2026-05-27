@@ -1,0 +1,118 @@
+name: InventorySaver
+main: cz.laerin.invsave.InventorySaver
+version: 4.1.1-laerin
+description: Automatic saving player inventories.
+author: Laerin
+api-version: "1.13"
+softdepend: [Essentials, CMI, Vault, MysqlPlayerDataBridge]
+website: https://irysmc.com/
+commands:
+  invsave:
+    description: InventorySaver operations.
+    usage: Ouch! There was an error when you execute this commands. Do the plugin load correctly?
+permissions:
+  invsave.*:
+    description: Gives access to all InventorySaver commands and events
+    default: op
+    children:
+      invsave.command.invsave: true
+      invsave.command.invsave.help: true
+      invsave.command.invsave.backup: true
+      invsave.command.invsave.cleanup: true
+      invsave.command.invsave.clear: true
+      invsave.command.invsave.clear.enderchest: true
+      invsave.command.invsave.delete: true
+      invsave.command.invsave.edit: true
+      invsave.command.invsave.edit.enderchest: true
+      invsave.command.invsave.history: true
+      invsave.command.invsave.history.enderchest: true
+      invsave.command.invsave.load: true
+      invsave.command.invsave.load.admin: true
+      invsave.command.invsave.reload: true
+      invsave.command.invsave.save: true
+      invsave.command.invsave.save.enderchest: true
+      invsave.command.invsave.saveall: true
+      invsave.command.invsave.saveall.enderchest: true
+      invsave.command.invsave.search: true
+      invsave.command.invsave.status: true
+      invsave.command.invsave.sync: true
+      invsave.command.invsave.sync.help: true
+      invsave.command.invsave.sync.edit: true
+      invsave.command.invsave.sync.edit.enderchest: true
+      invsave.command.invsave.sync.import: true
+      invsave.command.invsave.sync.locks: true
+      invsave.command.invsave.sync.migrate: true
+      invsave.command.invsave.sync.save: true
+      invsave.command.invsave.sync.save.help: true
+      invsave.command.invsave.sync.save.kickallinsync: true
+      invsave.command.invsave.sync.unlock: true
+      invsave.command.invsave.sync.unlock.help: true
+      invsave.command.invsave.sync.unlock.all: true
+      invsave.command.invsave.sync.unlock.player: true
+      invsave.command.invsave.tasks: true
+      invsave.command.invsave.tasks.help: true
+      invsave.command.invsave.tasks.stop: true
+      invsave.command.invsave.view: true
+      invsave.command.invsave.view.enderchest: true
+      invsave.inventory.admin.load-inventory-to-admin: true
+      invsave.inventory.admin.load-inventory-to-player: true
+      invsave.inventory.admin.set-up-xp-to-player: true
+      invsave.inventory.enderchest.admin.load-inventory-to-admin: true
+      invsave.inventory.enderchest.admin.load-inventory-to-player: true
+  invsave.commands.*:
+    description: Gives access to all commands
+    children:
+      invsave.command.invsave: true
+      invsave.command.invsave.help: true
+      invsave.command.invsave.backup: true
+      invsave.command.invsave.cleanup: true
+      invsave.command.invsave.clear: true
+      invsave.command.invsave.clear.enderchest: true
+      invsave.command.invsave.delete: true
+      invsave.command.invsave.edit: true
+      invsave.command.invsave.edit.enderchest: true
+      invsave.command.invsave.history: true
+      invsave.command.invsave.history.enderchest: true
+      invsave.command.invsave.load: true
+      invsave.command.invsave.load.admin: true
+      invsave.command.invsave.reload: true
+      invsave.command.invsave.save: true
+      invsave.command.invsave.save.enderchest: true
+      invsave.command.invsave.saveall: true
+      invsave.command.invsave.saveall.enderchest: true
+      invsave.command.invsave.search: true
+      invsave.command.invsave.status: true
+      invsave.command.invsave.sync: true
+      invsave.command.invsave.sync.help: true
+      invsave.command.invsave.sync.edit: true
+      invsave.command.invsave.sync.edit.enderchest: true
+      invsave.command.invsave.sync.import: true
+      invsave.command.invsave.sync.locks: true
+      invsave.command.invsave.sync.migrate: true
+      invsave.command.invsave.sync.save: true
+      invsave.command.invsave.sync.save.help: true
+      invsave.command.invsave.sync.save.kickallinsync: true
+      invsave.command.invsave.sync.unlock: true
+      invsave.command.invsave.sync.unlock.help: true
+      invsave.command.invsave.sync.unlock.all: true
+      invsave.command.invsave.sync.unlock.player: true
+      invsave.command.invsave.tasks: true
+      invsave.command.invsave.tasks.help: true
+      invsave.command.invsave.tasks.stop: true
+      invsave.command.invsave.tasks.list: true
+      invsave.command.invsave.view: true
+      invsave.command.invsave.view.enderchest: true
+  invsave.events.*:
+    description: Gives access to all events
+    children:
+      invsave.inventory.admin.load-inventory-to-admin: true
+      invsave.inventory.admin.load-inventory-to-player: true
+      invsave.inventory.admin.set-up-xp-to-player: true
+      invsave.inventory.enderchest.admin.load-inventory-to-admin: true
+      invsave.inventory.enderchest.admin.load-inventory-to-player: true
+      invsave.inventory.offline.edit: true
+      invsave.enderchest.offline.edit: true
+      invsave.inventory.history.edit: true
+      invsave.enderchest.history.edit: true
+      invsave.inventory.actual.edit: true
+      invsave.enderchest.actual.edit: true

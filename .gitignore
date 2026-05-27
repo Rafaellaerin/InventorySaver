@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Maven
+target/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime/plugin data
+plugins/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Archives and generated jars
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+*.tar
+*.tar.gz
+
+# Local env/config
+.env
+.env.*
